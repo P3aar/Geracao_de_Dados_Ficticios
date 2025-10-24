@@ -1,31 +1,43 @@
+📊 Geração de Dados Fictícios
+Script Python para geração de dados fictícios realistas em português do Brasil. Perfect para testes, desenvolvimento e projetos de análise de dados.
+
 ✨ Funcionalidades
-Geração de dados pessoais fictícios (nomes, emails, telefones)
+Geração de dados pessoais completos (nome, CPF, idade)
 
-Criação de endereços e informações geográficas aleatórias
+Criação de datas de nascimento compatíveis com a idade
 
-Geração de dados numéricos e categóricos variados
+Endereços realistas em português do Brasil
 
-Exportação em diferentes formatos
+Exportação automática para CSV
 
-Customização dos tipos de dados gerados
+Formatação de tabela para melhor visualização
+
+🎯 Dados Gerados
+Nome completo - Nomes realistas em português
+
+CPF - Números de CPF válidos e formatados
+
+Idade - Idades entre 18 e 60 anos
+
+Data de nascimento - Datas compatíveis com a idade
+
+Endereço completo - Endereços realistas
+
+Estado - Estados brasileiros
+
+País - Brasil (fixo)
 
 🛠️ Tecnologias Utilizadas
-Python
+Python - Linguagem principal
 
-Biblioteca Faker para dados realistas
+Pandas - Manipulação e exportação de dados
 
-Pandas para manipulação de dados
+Faker - Geração de dados fictícios realistas
 
-Outras bibliotecas de geração aleatória
+Random - Geração de números aleatórios
 
-🚀 Como Utilizar
-Execute o script principal para gerar conjuntos de dados fictícios. Configure a quantidade e tipos de dados conforme sua necessidade.
+📁 Saída
+O script gera um arquivo clientes.csv com todos os dados criados, pronto para uso em seus projetos.
 
-💡 Aplicações
-Testes de software e bancos de dados
-
-Desenvolvimento de aplicações
-
-Análise de dados e machine learning
-
-Prototipagem de sistemas
+👤 Autor
+Yuri Borges (P3aar) - Analista de dados jr Python
